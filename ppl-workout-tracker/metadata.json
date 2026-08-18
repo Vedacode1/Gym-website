@@ -1,0 +1,6 @@
+{
+  "name": "PPL Workout Tracker",
+  "description": "A high-performance 6-day PPLSPP workout logger with automated tuned rest timers, progressive overload tracking, and 8-week periodization.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
